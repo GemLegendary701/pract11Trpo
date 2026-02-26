@@ -1,0 +1,24 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="PrimaryBackground" Color="#1E2A32"/>
+    <SolidColorBrush x:Key="SecondaryBackground" Color="#2A3C46"/>
+    <SolidColorBrush x:Key="HeaderTextBrush" Color="#D6F4FF"/>
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#E4E8EB"/>
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#A1B4BF"/>
+    <SolidColorBrush x:Key="PrimaryButtonBrush" Color="#33B8B1"/>
+    <SolidColorBrush x:Key="DangerButtonBrush" Color="#E65A4F"/>
+    <SolidColorBrush x:Key="ButtonTextBrush" Color="#FFFFFF"/>
+    <SolidColorBrush x:Key="TextBoxBackgroundBrush" Color="#324650"/>
+    <SolidColorBrush x:Key="TextBoxBorderBrush" Color="#4A5D69"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#4FC3C7"/>
+    <SolidColorBrush x:Key="ErrorBackgroundBrush" Color="#3B1E1E"/>
+    <SolidColorBrush x:Key="ErrorBorderBrush" Color="#D93025"/>
+    <SolidColorBrush x:Key="ErrorTextBrush" Color="#FFB3B3"/>
+    <SolidColorBrush x:Key="BorderBrush" Color="#3C4D55"/>
+    <SolidColorBrush x:Key="MaterialDesignPaper" Color="#1E2A32"/>
+    <SolidColorBrush x:Key="MaterialDesignCardBackground" Color="#2A3C46"/>
+    <SolidColorBrush x:Key="MaterialDesignBody" Color="#E4E8EB"/>
+    <SolidColorBrush x:Key="MaterialDesignPrimary" Color="#33B8B1"/>
+    <SolidColorBrush x:Key="MaterialDesignSecondary" Color="#4FC3C7"/>
+    <SolidColorBrush x:Key="MaterialDesignValidationError" Color="#FFB3B3"/>
+</ResourceDictionary>
